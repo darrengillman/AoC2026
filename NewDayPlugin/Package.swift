@@ -17,7 +17,10 @@ let package = Package(
         intent: .custom(
           verb: "new-day",
           description: "Create template files for solutions and tests, and an empty data file for a new day."
-        )
+        ),
+        permissions: [
+          .writeToPackageDirectory(reason: "Creates the solution, test and data files for the new day.")
+        ]
       )
     ),
   ]
