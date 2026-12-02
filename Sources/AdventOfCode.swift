@@ -3,7 +3,7 @@ import AoCTools
 
 // Add each new day implementation to this array:
 let allChallenges: [any AdventDay] = [
-  Day01()
+  Day01(), Day02()
 ]
 
 
@@ -11,7 +11,7 @@ let allChallenges: [any AdventDay] = [
 @main
 struct AdventOfCode: AsyncParsableCommand {
   @Argument(help: "The day of the challenge. For December 1st, use '1'.")
-  var day: Int?
+  var day: Int? = 2
 
  // @Flag(help: "Benchmark the time taken by the solution")
   var benchmark: Bool = true
