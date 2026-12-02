@@ -1,10 +1,9 @@
 import Foundation
 
 struct Day02: AdventDay, Sendable {
-  // Save your data in a corresponding text file in the `Data` directory.
+  // Your puzzle input, loaded from Sources/Data/day02.txt.
   let data: String
-  let day = 0
-  let puzzleName: String = "--- Day 0: Placeholder! ---"
+  let puzzleName: String = "--- Day 2: Placeholder! ---"
 
   init(data: String) {
     self.data = data

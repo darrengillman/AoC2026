@@ -36,5 +36,11 @@ let package = Package(
       path: "Sources",
       resources: [.copy("Data")]
     ),
+    // Swift Testing suites written by the new-day plugin: Tests/DayNNTests.swift.
+    .testTarget(
+      name: "AdventOfCodeTests",
+      dependencies: ["AdventOfCode"],
+      path: "Tests"
+    ),
   ]
 )
